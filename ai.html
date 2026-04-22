@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>What Dog Breed Are You?</title>
+
+<style>
+body{
+  font-family:Arial;
+  text-align:center;
+  background:#f6f8ff;
+  padding:40px;
+}
+
+h1{color:#333;margin:5px}
+p{color:#666}
+
+button{
+  padding:12px 18px;
+  border:0;
+  border-radius:8px;
+  background:#4a6cf7;
+  color:white;
+  cursor:pointer;
+}
+
+button:hover{background:#3a56c7}
+
+#output{
+  margin:25px auto;
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  width:70%;
+  box-shadow:0 4px 12px rgba(0,0,0,.1);
+  text-align:left;
+}
+
+.label{color:#4a6cf7;font-weight:bold;font-size:18px}
+</style>
+</head>
+
+<body>
+
+<h1>🐶 What Dog Breed Are You?</h1>
+<p>Click below to find your dog personality match</p>
+
+<button onclick="quiz()">Find My Breed</button>
+
+<div id="output">Your result will appear here...</div>
+
+<script>
+function quiz(){
+
+const results=[
+{
+breed:"Golden Retriever",
+personality:"You are friendly, loyal, and love making others happy.",
+fact:"Golden Retrievers are one of the most popular family dogs."
+},
+{
+breed:"Shiba Inu",
+personality:"You are independent, confident, and a little stubborn.",
+fact:"Shibas are known for their strong personality and the Doge meme."
+},
+{
+breed:"Border Collie",
+personality:"You are smart, focused, and always full of energy.",
+fact:"Border Collies are often considered the smartest dog breed."
+},
+{
+breed:"French Bulldog",
+personality:"You are relaxed, chill, and enjoy comfort and downtime.",
+fact:"French Bulldogs are one of the most popular apartment dogs."
+},
+{
+breed:"German Shepherd",
+personality:"You are loyal, protective, and a natural leader.",
+fact:"German Shepherds are commonly used in police and service work."
+},
+{
+breed:"Corgi",
+personality:"You are playful, social, and full of personality.",
+fact:"Corgis are famously loved by Queen Elizabeth II."
+},
+{
+breed:"Toy Poodle",
+personality:"You are intelligent, elegant, and quick to learn new things.",
+fact:"Toy Poodles are one of the most intelligent dog breeds."
+}
+];
+
+let r=results[Math.floor(Math.random()*results.length)];
+
+document.getElementById("output").innerHTML=
+"<div class='label'>🐾 Your Breed:</div> "+r.breed+
+"<br><br><div class='label'>Personality:</div> "+r.personality+
+"<br><br><div class='label'>Fun Fact:</div> "+r.fact;
+}
+</script>
+
+</body>
+</html>
